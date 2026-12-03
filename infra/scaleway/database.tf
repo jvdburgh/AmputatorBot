@@ -1,6 +1,6 @@
-# Serverless PostgreSQL — scales to zero between requests. Expected steady-state
-# bill ~€2-4/mo at the bot's traffic shape (most queries hit the cache; warm
-# windows are short).
+# Serverless PostgreSQL — scales to zero between requests. Planned at ~€2-4/mo;
+# it was €10.58 in Nov 2026 because it never went idle (~0.1 vCPU all month).
+# The backend's pool closes idle connections after 30 s so it can sleep.
 #
 # Scaleway Serverless SQL doesn't use classic Postgres users. Instead the
 # container authenticates via an IAM application: the application UUID becomes
