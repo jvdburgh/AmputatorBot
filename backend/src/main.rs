@@ -31,6 +31,8 @@ async fn main() -> anyhow::Result<()> {
         .max_connections(10)
         // Serverless SQL bills every second it's awake, and an idle connection keeps it awake (sqlx's default is 10 min).
         .idle_timeout(Duration::from_secs(30))
+        // Waking it then sits in the request: give up early and treat it as a cache miss (Devvit gives up at 15 s).
+        .acquire_timeout(Duration::from_secs(5))
         .connect(&database_url)
         .await
         .with_context(|| format!("failed to connect to Postgres at {database_url}"))?;
