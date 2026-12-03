@@ -6,10 +6,6 @@ allowBuilds:
   protobufjs: true
   sharp: true
 overrides:
-  protobufjs: '~7.6.5' # Remove once Devvit ships a release that pins protobufjs >=7.6.5 upstream. Dependabot: 7.6.1/7.6.3/7.6.5 advisories, transitive via @devvit/protos.
   tmp: '^0.2.5' # Dependabot #1 + #4: path traversal + symlink-dir. Transitive via @devvit/cli > inquirer > external-editor (tmp@0.0.33).
-  ws: '^8.20.1' # Dependabot #3 / CVE-2026-45736: uninitialized memory disclosure. Patched in 8.20.1. Transitive via @devvit/cli + jsdom.
-  yaml@2: '^2.8.3' # Dependabot #2 / CVE-2026-33532: stack overflow on nested YAML. Patched in 2.8.3. Transitive in @astrojs/check via yaml-language-server (was 2.7.1). Scoped to yaml@2 so the unrelated yaml@1.10.3 sub-tree is left alone.
-  js-yaml@3: '^3.15.2' # Dependabot: js-yaml advisory patched in 3.15.2. Transitive via @devvit/cli > @oclif/core.
-  js-yaml@4: '^4.3.2' # Dependabot: js-yaml advisory patched in 4.3.2. Transitive via @devvit/cli.
-  image-size: '^2.0.3' # Dependabot: image-size advisory patched in 2.0.3. Transitive via @devvit/cli.
+  ws: '^8.23.0' # GHSA-37g9-w4hg-h9qr: memory-exhaustion DoS below 8.23.0. Transitive via devvit > @devvit/cli (ws@8.21.0).
+  isomorphic-git: '^1.38.8' # Dependabot #117-#119 + #129-#131. @devvit/cli 0.15.6 still pins isomorphic-git@1.33.1.

@@ -28,9 +28,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: jdx/mise-action@v4.2.3
+      - uses: jdx/mise-action@v5.5.0
         with:
-          version: 2026.5.15
+          version: 2026.12.2
           install: true
           cache: true
 
@@ -41,8 +41,10 @@ jobs:
       - name: Biome
         run: pnpm exec biome ci .
 
-      - name: Astro check
-        run: pnpm exec astro check
+      - name: Type check (tsc + ts-content-mapper)
+        run: |
+          pnpm exec astro sync
+          pnpm exec tsc --noEmit --runExternalCode
 
       - name: Test
         run: pnpm exec vitest run

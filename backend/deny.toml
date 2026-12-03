@@ -6,6 +6,13 @@ all-features = true
 
 [advisories]
 version = 2
+ignore = [
+    # chrono is flagged unmaintained (no fix, not a vulnerability). We only use
+    # it for sqlx's TIMESTAMPTZ mapping, one RFC 3339 stamp in record_fixtures
+    # and test fixtures; sqlx 0.9 offers `time` but no `jiff` feature yet.
+    # Drop once we've picked a replacement.
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained; replacement pending a library decision" },
+]
 
 [bans]
 multiple-versions = "warn"

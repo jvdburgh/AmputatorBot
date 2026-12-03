@@ -52,7 +52,7 @@ All parts of AmputatorBot are open-sourced in this monorepo:
 
 Before we dive in, here's a quick overview of the tools we use.
 
-- **[mise](https://mise.jdx.dev)** — pins Rust stable, Node 22, pnpm 11, just, and lefthook for this repo. `mise install` reproduces the whole toolchain from `mise.toml`.
+- **[mise](https://mise.jdx.dev)** — pins Rust stable, Node 26 (LTS), pnpm 12, just, and lefthook for this repo. `mise install` reproduces the whole toolchain from `mise.toml`.
 - **[just](https://github.com/casey/just)** — task runner. Every subproject has its own `justfile`. `just <recipe>` from the repo root fans out to all three projects where it makes sense. Try `just --list`.
 - **[pnpm](https://pnpm.io)** — workspace package manager for `devvit-app/` and `website/`. `pnpm install` from the repo root sets both up.
 - **[cargo](https://doc.rust-lang.org/cargo/)** — Rust's build + test runner. We add **[cargo-nextest](https://nexte.st)** (faster tests + per-test isolation) and **[cargo-deny](https://embarkstudios.github.io/cargo-deny/)** (license + vuln audit).

@@ -14,8 +14,12 @@ fmt-check:
 lint:
     pnpm exec biome check .
 
+# TS 7.1+ type-checks .astro files through @astrojs/ts-content-mapper (the
+# successor to `astro check`, which refuses TS 7). `astro sync` generates the
+# .astro/ types first; --runExternalCode lets tsc load the content mapper.
 type-check:
-    pnpm exec astro check
+    pnpm exec astro sync
+    pnpm exec tsc --noEmit --runExternalCode
 
 test:
     pnpm exec vitest run

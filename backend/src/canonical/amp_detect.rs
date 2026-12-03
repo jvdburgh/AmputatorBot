@@ -95,11 +95,7 @@ pub fn is_cached_amp(url: &str) -> bool {
 
     let on_google = host.starts_with("www.google.");
     let on_bing = host.starts_with("www.bing.");
-    if (on_google || on_bing) && path.starts_with("/amp/") {
-        return true;
-    }
-
-    false
+    (on_google || on_bing) && path.starts_with("/amp/")
 }
 
 #[cfg(test)]
