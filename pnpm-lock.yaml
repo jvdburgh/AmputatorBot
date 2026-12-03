@@ -183,6 +183,7 @@ settings:
 
 overrides:
   tmp: ^0.2.5
+  ws: ^8.23.0
   isomorphic-git: ^1.38.8
 
 importers:
@@ -215,7 +216,7 @@ importers:
         version: 7.0.0-dev.20260707.2
       devvit:
         specifier: 0.15.6
-        version: 0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(typescript@7.0.2)
+        version: 0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(supports-color@8.1.1)(typescript@7.0.2)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -3934,18 +3935,6 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
   ws@8.23.1:
     resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
@@ -4321,7 +4310,7 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/cli@0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(typescript@7.0.2)':
+  '@devvit/cli@0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
       '@devvit/build-pack': 0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(twirp-ts@2.5.0)
       '@devvit/builders': 0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(twirp-ts@2.5.0)
@@ -4334,19 +4323,19 @@ snapshots:
       '@oclif/core': 2.9.4(@types/node@26.6.11)(typescript@7.0.2)
       '@oclif/plugin-help': 5.2.14(@types/node@26.6.11)(typescript@7.0.2)
       '@oclif/plugin-not-found': 2.3.34(@types/node@26.6.11)(typescript@7.0.2)
-      '@oclif/plugin-warn-if-update-available': 2.0.45(@types/node@26.6.11)(typescript@7.0.2)
+      '@oclif/plugin-warn-if-update-available': 2.0.45(@types/node@26.6.11)(supports-color@8.1.1)(typescript@7.0.2)
       '@types/ws': 8.5.12
       chalk: 4.1.2
       chokidar: 3.5.3
       date-fns: 2.29.3
       dotenv: 16.5.0
       execa: 9.6.1
-      file-type: 21.3.2
+      file-type: 21.3.2(supports-color@8.1.1)
       ignore: 7.0.5
       image-size: 2.0.4
       inquirer: 9.1.4
       isomorphic-git: 1.44.21
-      jsdom: 24.1.0
+      jsdom: 24.1.0(supports-color@8.1.1)
       jszip: 3.10.1
       mime-types: 3.0.2
       mustache: 4.2.0
@@ -4356,7 +4345,7 @@ snapshots:
       string-length: 5.0.1
       tiny-glob: 0.2.9
       twirp-ts: 2.5.0
-      ws: 8.21.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@devvit/server'
       - '@devvit/shared'
@@ -4902,13 +4891,13 @@ snapshots:
       - '@types/node'
       - typescript
 
-  '@oclif/plugin-warn-if-update-available@2.0.45(@types/node@26.6.11)(typescript@7.0.2)':
+  '@oclif/plugin-warn-if-update-available@2.0.45(@types/node@26.6.11)(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
       '@oclif/core': 2.9.4(@types/node@26.6.11)(typescript@7.0.2)
       chalk: 4.1.2
       debug: 4.4.3(supports-color@8.1.1)
       fs-extra: 9.1.0
-      http-call: 5.3.0
+      http-call: 5.3.0(supports-color@8.1.1)
       lodash: 4.18.1
       semver: 7.8.6
     transitivePeerDependencies:
@@ -5147,7 +5136,7 @@ snapshots:
       '@types/react': 19.3.3
       '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
-  '@tokenizer/inflate@0.4.1':
+  '@tokenizer/inflate@0.4.1(supports-color@8.1.1)':
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       token-types: 6.2.0
@@ -5823,9 +5812,9 @@ snapshots:
     dependencies:
       dequal: 2.0.3
 
-  devvit@0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(typescript@7.0.2):
+  devvit@0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(supports-color@8.1.1)(typescript@7.0.2):
     dependencies:
-      '@devvit/cli': 0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(typescript@7.0.2)
+      '@devvit/cli': 0.15.6(@devvit/server@0.15.6(twirp-ts@2.5.0))(@devvit/shared@0.15.6(twirp-ts@2.5.0))(@types/node@26.6.11)(google-protobuf@3.21.4)(supports-color@8.1.1)(typescript@7.0.2)
     transitivePeerDependencies:
       - '@devvit/server'
       - '@devvit/shared'
@@ -6035,9 +6024,9 @@ snapshots:
     dependencies:
       is-unicode-supported: 2.1.0
 
-  file-type@21.3.2:
+  file-type@21.3.2(supports-color@8.1.1):
     dependencies:
-      '@tokenizer/inflate': 0.4.1
+      '@tokenizer/inflate': 0.4.1(supports-color@8.1.1)
       strtok3: 10.8.0
       token-types: 6.2.0
       uint8array-extras: 1.6.0
@@ -6219,7 +6208,7 @@ snapshots:
 
   http-cache-semantics@4.3.0: {}
 
-  http-call@5.3.0:
+  http-call@5.3.0(supports-color@8.1.1):
     dependencies:
       content-type: 1.0.5
       debug: 4.4.3(supports-color@8.1.1)
@@ -6230,14 +6219,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  http-proxy-agent@7.0.2:
+  http-proxy-agent@7.0.2(supports-color@8.1.1):
     dependencies:
       agent-base: 7.1.4
       debug: 4.4.3(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@7.0.6:
+  https-proxy-agent@7.0.6(supports-color@8.1.1):
     dependencies:
       agent-base: 7.1.4
       debug: 4.4.3(supports-color@8.1.1)
@@ -6394,15 +6383,15 @@ snapshots:
       argparse: 1.0.10
       esprima: 4.0.1
 
-  jsdom@24.1.0:
+  jsdom@24.1.0(supports-color@8.1.1):
     dependencies:
       cssstyle: 4.6.0
       data-urls: 5.0.0
       decimal.js: 10.6.0
       form-data: 4.0.6
       html-encoding-sniffer: 4.0.0
-      http-proxy-agent: 7.0.2
-      https-proxy-agent: 7.0.6
+      http-proxy-agent: 7.0.2(supports-color@8.1.1)
+      https-proxy-agent: 7.0.6(supports-color@8.1.1)
       is-potential-custom-element-name: 1.0.1
       nwsapi: 2.2.28
       parse5: 7.3.0
@@ -7523,8 +7512,6 @@ snapshots:
       strip-ansi: 7.2.0
 
   wrappy@1.0.2: {}
-
-  ws@8.21.0: {}
 
   ws@8.23.1: {}
 

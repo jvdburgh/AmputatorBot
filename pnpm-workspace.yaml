@@ -7,4 +7,5 @@ allowBuilds:
   sharp: true
 overrides:
   tmp: '^0.2.5' # Dependabot #1 + #4: path traversal + symlink-dir. Transitive via @devvit/cli > inquirer > external-editor (tmp@0.0.33).
+  ws: '^8.23.0' # GHSA-37g9-w4hg-h9qr: memory-exhaustion DoS below 8.23.0. Transitive via devvit > @devvit/cli (ws@8.21.0).
   isomorphic-git: '^1.38.8' # Dependabot #117-#119 + #129-#131. @devvit/cli 0.15.6 still pins isomorphic-git@1.33.1.
