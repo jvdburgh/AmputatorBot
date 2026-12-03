@@ -35,7 +35,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/react": "^16.3.3",
     "jsdom": "^31.0.1",
-    "typescript": "7.1.0-beta",
+    "typescript": "7.1.0-dev.20261129.1",
     "vitest": "^5.1.2"
   }
 }
