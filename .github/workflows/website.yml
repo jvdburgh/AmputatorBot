@@ -41,8 +41,10 @@ jobs:
       - name: Biome
         run: pnpm exec biome ci .
 
-      - name: Astro check
-        run: pnpm exec astro check
+      - name: Type check (tsc + ts-content-mapper)
+        run: |
+          pnpm exec astro sync
+          pnpm exec tsc --noEmit --runExternalCode
 
       - name: Test
         run: pnpm exec vitest run

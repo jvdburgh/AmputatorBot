@@ -48,7 +48,7 @@ Toolchain managed by `mise` — `mise install` reproduces the pinned Rust + Node
 - Postgres 17 on Scaleway Managed Database (smallest tier — DB is 42.56 MB)
 - Hosting: Scaleway Serverless Containers (Paris/AMS, EU)
 - Lint + format: **Biome** (JS/TS), `rustfmt` + `clippy` (Rust)
-- Type check: **`tsgo`** (TypeScript Native Preview, Go port), `astro check`
+- Type check: **`tsgo`** (TypeScript Native Preview, Go port) in devvit-app; `tsc` 7.1 + `@astrojs/ts-content-mapper` for `.astro` files in the website (replaces `astro check`, which refuses TS 7)
 - Test: **`cargo nextest`** + `insta` (Rust), **Vitest** (TS)
 - CI: GitHub Actions, path-filtered
 
