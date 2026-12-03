@@ -36,7 +36,7 @@ jobs:
 
       - name: Install deps
         working-directory: .
-        run: pnpm install --frozen-lockfile --filter amputatorbot-devvit-app...
+        run: pnpm install --frozen-lockfile --filter amputatorbot-app...
 
       - name: Biome
         run: pnpm exec biome ci .
