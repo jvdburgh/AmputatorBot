@@ -17,7 +17,8 @@
 FROM node:26-slim AS website-deps
 # node:26-slim doesn't ship corepack (slim variants strip optional tooling);
 # install pnpm directly via npm instead. Pin the same version as the workspace.
-RUN npm install -g pnpm@11.3.0
+# npm 11 skips install scripts unless allow-listed; pnpm's links its native binary.
+RUN npm install -g --allow-scripts=pnpm pnpm@12.25.1
 WORKDIR /app
 
 # Workspace manifests only — keeps this layer cacheable as long as no
@@ -43,7 +44,7 @@ RUN pnpm --filter amputatorbot-website build
 # -----------------------------------------------------------------------------
 # Stage 3: cargo-chef base
 # -----------------------------------------------------------------------------
-FROM rust:1.97-slim AS rust-chef
+FROM rust:1.100-slim AS rust-chef
 RUN cargo install cargo-chef --locked
 WORKDIR /app
 
