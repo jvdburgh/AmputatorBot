@@ -15,18 +15,18 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@devvit/web": "^0.15.6",
-    "@hono/node-server": "^2.1.11",
+    "@devvit/web": "^0.15.9",
+    "@hono/node-server": "^2.2.0",
     "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@devvit/start": "^0.15.6",
-    "@types/node": "^26.6.11",
+    "@biomejs/biome": "^2.6.12",
+    "@devvit/start": "^0.15.9",
+    "@types/node": "^26.6.12",
     "@typescript/native-preview": "latest",
-    "devvit": "0.15.6",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "devvit": "0.15.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "license": "GPL-3.0-or-later"
